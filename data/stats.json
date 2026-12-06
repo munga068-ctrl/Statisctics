@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T15:35:14.947305+00:00",
-  "total_days": 283,
-  "first_hour_hod_count": 123,
+  "generated_at": "2026-12-06T15:40:21.616230+00:00",
+  "total_days": 284,
+  "first_hour_hod_count": 124,
   "first_hour_lod_count": 156,
   "both_first_hour_count": 31,
   "profile_counts": {
     "[AM DR Low LOD]-[3:30-4PM HOD]": 45,
     "[AM DR Low LOD]-[11AM-1PM HOD]": 41,
     "[AM DR High HOD]-[11AM-1PM LOD] ": 35,
+    "[AM DR High HOD]-[3:30-4PM LOD]": 32,
     "[AM ADR High HOD]-[AM ADR Low LOD]": 31,
-    "[AM DR High HOD]-[3:30-4PM LOD]": 31,
     "[AM DR Low LOD]-[1-2 PM HOD] ": 23,
     "[AM DR High HOD]-[1-2 PM LOD]": 17,
     "[AM DR Low LOD]-[2:50-3:10 HOD]": 16,
@@ -25,14 +25,14 @@
     "[1-2 PM LOD]-[3:30-4 PM HOD]": 1
   },
   "direction_totals": {
+    "DOWNCLOSE": 105,
     "UPCLOSE": 104,
     "SIDEWAYS": 37,
-    "BOTHWAYS": 38,
-    "DOWNCLOSE": 104
+    "BOTHWAYS": 38
   },
   "direction_first_hour_hod": {
+    "DOWNCLOSE": 94,
     "SIDEWAYS": 18,
-    "DOWNCLOSE": 93,
     "BOTHWAYS": 8,
     "UPCLOSE": 4
   },
@@ -43,6 +43,18 @@
     "DOWNCLOSE": 19
   },
   "direction_profile_counts": {
+    "DOWNCLOSE": {
+      "[AM DR High HOD]-[3:30-4PM LOD]": 32,
+      "[AM DR High HOD]-[11AM-1PM LOD] ": 24,
+      "[AM DR High HOD]-[1-2 PM LOD]": 13,
+      "[AM DR High HOD]-[2:50-3:10 LOD]": 7,
+      "[11AM-1PM HOD]-[3:30-4PM LOD]": 6,
+      "[AM DR Low LOD]-[11AM-1PM HOD]": 1,
+      "[11AM-1PM HOD]-[11AM-1PM LOD]": 1,
+      "[AM ADR High HOD]-[AM ADR Low LOD]": 18,
+      "[2:30-4PM]-[HOD LOD]": 1,
+      "[11AM-1PM HOD]-[2:50-3:10 LOD]": 2
+    },
     "UPCLOSE": {
       "[AM DR Low LOD]-[11AM-1PM HOD]": 21,
       "[AM DR Low LOD]-[3:30-4PM HOD]": 37,
@@ -79,18 +91,6 @@
       "[11AM-1PM LOD]-[3:30-4PM HOD]": 2,
       "[11AM-1PM LOD]-[2:50-3:10 HOD]": 1,
       "[AM DR High HOD]-[2:50-3:10 LOD]": 1
-    },
-    "DOWNCLOSE": {
-      "[AM DR High HOD]-[11AM-1PM LOD] ": 24,
-      "[AM DR High HOD]-[3:30-4PM LOD]": 31,
-      "[AM DR High HOD]-[1-2 PM LOD]": 13,
-      "[AM DR High HOD]-[2:50-3:10 LOD]": 7,
-      "[11AM-1PM HOD]-[3:30-4PM LOD]": 6,
-      "[AM DR Low LOD]-[11AM-1PM HOD]": 1,
-      "[11AM-1PM HOD]-[11AM-1PM LOD]": 1,
-      "[AM ADR High HOD]-[AM ADR Low LOD]": 18,
-      "[2:30-4PM]-[HOD LOD]": 1,
-      "[11AM-1PM HOD]-[2:50-3:10 LOD]": 2
     }
   }
 }
