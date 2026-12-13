@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T03:10:17.791671+00:00",
-  "total_days": 286,
+  "generated_at": "2026-12-13T03:15:18.635817+00:00",
+  "total_days": 287,
   "first_hour_hod_count": 126,
   "first_hour_lod_count": 156,
   "both_first_hour_count": 31,
@@ -20,14 +20,14 @@
     "[11AM-1PM HOD]-[2:50-3:10 LOD]": 4,
     "[11AM-1PM HOD]-[1-2PM LOD]": 3,
     "[11AM-1PM LOD]-[2:50-3:10 HOD]": 3,
+    "[2:30-4PM]-[HOD LOD]": 2,
     "[11AM-1PM LOD]-[1-2PM HOD]": 1,
-    "[2:30-4PM]-[HOD LOD]": 1,
     "[1-2 PM LOD]-[3:30-4 PM HOD]": 1
   },
   "direction_totals": {
+    "UPCLOSE": 105,
     "SIDEWAYS": 39,
     "DOWNCLOSE": 105,
-    "UPCLOSE": 104,
     "BOTHWAYS": 38
   },
   "direction_first_hour_hod": {
@@ -43,6 +43,16 @@
     "DOWNCLOSE": 19
   },
   "direction_profile_counts": {
+    "UPCLOSE": {
+      "[2:30-4PM]-[HOD LOD]": 1,
+      "[AM DR Low LOD]-[11AM-1PM HOD]": 21,
+      "[AM DR Low LOD]-[3:30-4PM HOD]": 37,
+      "[AM ADR High HOD]-[AM ADR Low LOD]": 4,
+      "[AM DR Low LOD]-[1-2 PM HOD] ": 18,
+      "[11AM-1PM LOD]-[3:30-4PM HOD]": 7,
+      "[AM DR Low LOD]-[2:50-3:10 HOD]": 16,
+      "[11AM-1PM LOD]-[2:50-3:10 HOD]": 1
+    },
     "SIDEWAYS": {
       "[AM DR High HOD]-[11AM-1PM LOD] ": 8,
       "[AM ADR High HOD]-[AM ADR Low LOD]": 8,
@@ -67,15 +77,6 @@
       "[AM ADR High HOD]-[AM ADR Low LOD]": 18,
       "[2:30-4PM]-[HOD LOD]": 1,
       "[11AM-1PM HOD]-[2:50-3:10 LOD]": 2
-    },
-    "UPCLOSE": {
-      "[AM DR Low LOD]-[11AM-1PM HOD]": 21,
-      "[AM DR Low LOD]-[3:30-4PM HOD]": 37,
-      "[AM ADR High HOD]-[AM ADR Low LOD]": 4,
-      "[AM DR Low LOD]-[1-2 PM HOD] ": 18,
-      "[11AM-1PM LOD]-[3:30-4PM HOD]": 7,
-      "[AM DR Low LOD]-[2:50-3:10 HOD]": 16,
-      "[11AM-1PM LOD]-[2:50-3:10 HOD]": 1
     },
     "BOTHWAYS": {
       "[AM DR Low LOD]-[11AM-1PM HOD]": 12,
