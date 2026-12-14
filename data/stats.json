@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T00:10:20.710454+00:00",
-  "total_days": 288,
+  "generated_at": "2026-12-14T00:15:28.422845+00:00",
+  "total_days": 289,
   "first_hour_hod_count": 127,
-  "first_hour_lod_count": 156,
+  "first_hour_lod_count": 157,
   "both_first_hour_count": 31,
   "profile_counts": {
     "[AM DR Low LOD]-[3:30-4PM HOD]": 45,
-    "[AM DR Low LOD]-[11AM-1PM HOD]": 41,
+    "[AM DR Low LOD]-[11AM-1PM HOD]": 42,
     "[AM DR High HOD]-[11AM-1PM LOD] ": 37,
     "[AM DR High HOD]-[3:30-4PM LOD]": 33,
     "[AM ADR High HOD]-[AM ADR Low LOD]": 31,
@@ -25,8 +25,8 @@
     "[1-2 PM LOD]-[3:30-4 PM HOD]": 1
   },
   "direction_totals": {
+    "UPCLOSE": 106,
     "DOWNCLOSE": 106,
-    "UPCLOSE": 105,
     "SIDEWAYS": 39,
     "BOTHWAYS": 38
   },
@@ -37,12 +37,22 @@
     "UPCLOSE": 4
   },
   "direction_first_hour_lod": {
-    "UPCLOSE": 96,
+    "UPCLOSE": 97,
     "SIDEWAYS": 22,
     "BOTHWAYS": 19,
     "DOWNCLOSE": 19
   },
   "direction_profile_counts": {
+    "UPCLOSE": {
+      "[AM DR Low LOD]-[11AM-1PM HOD]": 22,
+      "[2:30-4PM]-[HOD LOD]": 1,
+      "[AM DR Low LOD]-[3:30-4PM HOD]": 37,
+      "[AM ADR High HOD]-[AM ADR Low LOD]": 4,
+      "[AM DR Low LOD]-[1-2 PM HOD] ": 18,
+      "[11AM-1PM LOD]-[3:30-4PM HOD]": 7,
+      "[AM DR Low LOD]-[2:50-3:10 HOD]": 16,
+      "[11AM-1PM LOD]-[2:50-3:10 HOD]": 1
+    },
     "DOWNCLOSE": {
       "[AM DR High HOD]-[3:30-4PM LOD]": 33,
       "[AM DR High HOD]-[11AM-1PM LOD] ": 24,
@@ -54,16 +64,6 @@
       "[AM ADR High HOD]-[AM ADR Low LOD]": 18,
       "[2:30-4PM]-[HOD LOD]": 1,
       "[11AM-1PM HOD]-[2:50-3:10 LOD]": 2
-    },
-    "UPCLOSE": {
-      "[2:30-4PM]-[HOD LOD]": 1,
-      "[AM DR Low LOD]-[11AM-1PM HOD]": 21,
-      "[AM DR Low LOD]-[3:30-4PM HOD]": 37,
-      "[AM ADR High HOD]-[AM ADR Low LOD]": 4,
-      "[AM DR Low LOD]-[1-2 PM HOD] ": 18,
-      "[11AM-1PM LOD]-[3:30-4PM HOD]": 7,
-      "[AM DR Low LOD]-[2:50-3:10 HOD]": 16,
-      "[11AM-1PM LOD]-[2:50-3:10 HOD]": 1
     },
     "SIDEWAYS": {
       "[AM DR High HOD]-[11AM-1PM LOD] ": 8,
