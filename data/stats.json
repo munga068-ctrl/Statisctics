@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T00:05:20.719295+00:00",
-  "total_days": 293,
+  "generated_at": "2026-12-31T00:10:26.029528+00:00",
+  "total_days": 294,
   "first_hour_hod_count": 129,
-  "first_hour_lod_count": 158,
+  "first_hour_lod_count": 159,
   "both_first_hour_count": 31,
   "profile_counts": {
-    "[AM DR Low LOD]-[3:30-4PM HOD]": 46,
+    "[AM DR Low LOD]-[3:30-4PM HOD]": 47,
     "[AM DR Low LOD]-[11AM-1PM HOD]": 42,
     "[AM DR High HOD]-[11AM-1PM LOD] ": 37,
     "[AM DR High HOD]-[3:30-4PM LOD]": 35,
@@ -25,7 +25,7 @@
     "[1-2 PM LOD]-[3:30-4 PM HOD]": 1
   },
   "direction_totals": {
-    "UPCLOSE": 108,
+    "UPCLOSE": 109,
     "DOWNCLOSE": 108,
     "SIDEWAYS": 39,
     "BOTHWAYS": 38
@@ -37,14 +37,14 @@
     "UPCLOSE": 4
   },
   "direction_first_hour_lod": {
-    "UPCLOSE": 98,
+    "UPCLOSE": 99,
     "SIDEWAYS": 22,
     "BOTHWAYS": 19,
     "DOWNCLOSE": 19
   },
   "direction_profile_counts": {
     "UPCLOSE": {
-      "[AM DR Low LOD]-[3:30-4PM HOD]": 38,
+      "[AM DR Low LOD]-[3:30-4PM HOD]": 39,
       "[11AM-1PM LOD]-[3:30-4PM HOD]": 8,
       "[AM DR Low LOD]-[11AM-1PM HOD]": 22,
       "[2:30-4PM]-[HOD LOD]": 1,
